@@ -34,7 +34,7 @@ export const IMPACT_METRICS: ImpactMetric[] = [
     label: 'HEDIS Cycle Time',
     detail: 'Replaced 5-day manual validation with automated control plane',
   },
-  {
+  {    
     value: '570,000+',
     label: 'Patients / Month',
     detail: 'Processed across 32 HEDIS measures per monthly cycle',
