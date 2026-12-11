@@ -20,7 +20,7 @@ export const PROFILE = {
   domain: 'Manojkd.netlify.app',
   resumeDriveUrl:
     'https://drive.google.com/file/d/1UUuxwzs1ESJ0zs6MKz5km1zcAmX5cCe7/view?usp=sharing',
-  photoPath: '/images/profile.jpg',
+  photoPath: '/images/profile.png',
   summary:
     'Senior Software Engineer with 4.5 years of experience building multi-tenant US healthcare platforms in C#, ASP.NET Core, and SQL Server, paired with Python/Django and Playwright automation.',
   aboutStory:
